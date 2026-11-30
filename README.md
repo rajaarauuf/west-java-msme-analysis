@@ -8,7 +8,7 @@ This project analyzes projected MSME data in West Java from 2017 to 2023 to unde
 
 The analysis uses SQL in Google BigQuery for data cleaning, validation, and exploratory data analysis (EDA), with the findings presented through an interactive dashboard built in Google Looker Studio.
 
-![West Java MSME Dashboard Overview](Images/dashboard_preview)
+![West Java MSME Dashboard Overview](images/dashboard_preview.png)
 
 This project explores projected MSME growth, regional distribution, and business category composition across West Java from 2017 to 2023.
 
